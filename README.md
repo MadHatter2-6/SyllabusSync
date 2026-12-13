@@ -36,3 +36,17 @@ Instead of manually copying dozens of assignment due dates from course syllabi (
 ```bash
 git clone https://github.com/MadHatter2-6/SyllabusSync-AI.git
 cd SyllabusSync-AI
+### 2. Install Dependencies.
+pip install streamlit pandas ics pypdf google-genai
+### 3. Launch the Web Dashboard
+streamlit run app.py
+ Project Roadmap
+
+Phase 1: Build interactive Streamlit UI, editable Pandas DataFrame, .ics Calendar exporter, and VS Code Markdown generator.
+
+Phase 2: Integrate pypdf and the Google Gemini API to automatically extract assignment names and due dates from uploaded PDF syllabi.
+
+Phase 3: Configure automated daily morning agenda notifications (7:00 AM daily briefing even on zero-due-date days).
+👤 Author
+Blake McHone
+Cybersecurity & Programming Student at Greenville Technical College
